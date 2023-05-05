@@ -7,4 +7,5 @@
 
 |Sl No.|Questions|Answers|Objective / Function / Constraint|
 |------|---------|-------|---------------------------------|
-|1|What is you rname?|ABS| YES|
+|1|What are the basic requirements you need?|It should have some sort of launching mechanism.|Function|
+|2|How do you want it to function?|
