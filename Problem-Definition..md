@@ -7,3 +7,4 @@
 
 |Sl No.|Questions|Answers|Objective / Function / Constraint|
 |------|---------|-------|---------------------------------|
+|1|What is you rname?|ABS| YES|
