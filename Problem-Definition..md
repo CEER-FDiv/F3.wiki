@@ -18,6 +18,7 @@
 |9|Any other suggestions you would like to tell?|The toy should give the user a premium experience as it on the higher budget end.|Function|
 
 <h2>1.2 Identifying client objectives
+
 |Sl no.|Objectives|
 |------|----------|
 |1|Machine should preferably be semi-automatic.|
@@ -25,6 +26,7 @@
 |3|Machine should be portable.|
 
 <h2>1.3 Identifying Constraints.
+
 |Sl No.|Functions|
 |------|---------|
 |1|It should cost less than Rs.3000|
@@ -32,6 +34,7 @@
 |3|It should be meant for children teenagers and athletes.|
 
 <h2>1.4 Establish Functions.
+
 |Sl no.|Function|
 |------|--------|
 |1|It should have a launching mechanism|
