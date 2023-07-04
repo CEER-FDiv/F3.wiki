@@ -1,3 +1,3 @@
-****Project topic:Table tennis ball launcher****
+****Project Topic: Table Tennis ball launcher****
 
-****Project Name:Turbo topspin titan****
+****Project Name: Turbo Topspin Titan****
