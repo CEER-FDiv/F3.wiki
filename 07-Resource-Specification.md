@@ -51,7 +51,7 @@ As per the Standard Motor Selection chart, based on our torque = 2.21. We select
    Total Current
                    =900 mA*1.1.5
                    =1.35 A
-  Therefore we require 12v,1a Adaptor.
+  Therefore we require 12v,1a Adaptor
 
 #### 7.2.2 For Arduino
 
@@ -63,7 +63,7 @@ As per the Standard Motor Selection chart, based on our torque = 2.21. We select
    Total current 
                   =20 mA*1.5
                   =0.03 A
-  Therefore we require 9v,1a Adaptor.
+  Therefore we require 9v,1a Adaptor
 
 
 
