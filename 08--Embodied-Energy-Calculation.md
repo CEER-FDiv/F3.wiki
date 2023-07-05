@@ -1,4 +1,4 @@
-### Emboided Energy Calculation 
+ 
 
 |SI.NO|CONSUMABLES|L(m)|W(m)|T/D(m)|WEIGHT(kg)|VOLUME(m^3)|QUANTITY|TOTAL VOLUME(m^3)|TOTAL WEIGHT(kg)|UNIT EMBOIDED ENERGY(MJ/m^3)|UNIT EMBOIDED ENERGY(MJ/kg)|TOTAL EMBOIDED ENERGY(MJ)|
 |------|-------|---|----|----|-------|-------|-----|--------|-----------|----------------|-----------------|-----------------|
