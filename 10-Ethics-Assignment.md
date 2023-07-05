@@ -1,7 +1,7 @@
 # Sneha:
 ![WhatsApp Image 2023-07-04 at 21 37 55](https://github.com/CEER-FDiv/F3/assets/132465627/5387ad0d-7548-476f-a026-1b5847716863)
 
-# Snejal:
+# Sejal:
 ![WhatsApp Image 2023-07-04 at 21 37 55](https://github.com/CEER-FDiv/F3/assets/132465627/4ddb30f1-2874-4b58-a109-57378faed2b2)
 
 # Niket:
