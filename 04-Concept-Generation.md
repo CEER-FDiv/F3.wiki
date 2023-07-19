@@ -6,7 +6,7 @@
 
 ## 4.2 Concept 2
 
-![concept 2](https://github.com/CEER-FDiv/F3/assets/131463299/8e751218-fc91-4bfe-803c-8c7a992d4645)
+![ttb](https://github.com/CEER-FDiv/F3/assets/131463299/98ce0c2f-2989-4ad4-a0de-220eb82f273b)
 
 ## 4.3 Concept 3
 
