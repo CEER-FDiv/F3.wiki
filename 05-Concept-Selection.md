@@ -44,5 +44,6 @@
 
 ## 5.4 Finalized Idea
 
-![457b6fc8-3770-4c90-8879-74447a1654da](https://github.com/CEER-FDiv/F3/assets/118813769/cbd85ec7-317d-49c0-aaf2-9fb5ecd393de)
+![ttb](https://github.com/CEER-FDiv/F3/assets/131463299/5a6cbed1-c331-4665-a71e-9bb3b68904d4)
+
 
