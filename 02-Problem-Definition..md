@@ -40,7 +40,7 @@ Toy company is in need of an innovative toy for children to be made, which invol
 
 PROBLEM DEFINITION 1.1-
 
-Design a semi-automatic launching toy,which is able to hit the target 
+Design a semi-automatic launching toy,which is able to hit the target  and it should be portable and user friendly.
 
 <h2>2.4 Identifying Constraints.
 
@@ -49,6 +49,9 @@ Design a semi-automatic launching toy,which is able to hit the target
 |1|It should cost less than Rs.3000|
 |2|There are around 250 units to be made.|
 |3|It should be meant for children teenagers and athletes.|
+
+PROBLEM DEFINITION 1.2-
+Design a semi-automatic launching toy which is able to hit the target on our commands ,it should be portable and user friendly .Machine must not exceed the size of 2 feet in length,1feet in height and 1feet in width,should be able to launch and hit the target atleast 5 times and cost to build the toy should not exceed Rs 3000/-
 
 <h2>2.5 Establish Functions.
 
