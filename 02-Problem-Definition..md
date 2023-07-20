@@ -1,11 +1,11 @@
-<h2> 2.1 Need Statement:
+<h2>  Need Statement:
 
 Toy company is in need of an innovative toy for children to be made, which involves launching mechanism and also is safe for them to play with.
 
 
 
 
-<h2> 2.2 Question And Answers
+<h2> 2.1 Question And Answers
 
 |Sl No.|Questions|Answers|Objective / Function / Constraint|
 |------|---------|-------|---------------------------------|
@@ -19,6 +19,17 @@ Toy company is in need of an innovative toy for children to be made, which invol
 |8|What is your budget range?|I can afford each each toy to be of anywhere from 2,500 to 3,500.|Constraint|
 |9|Any other suggestions you would like to tell?|The toy should give the user a premium experience as it on the higher budget end.|Function|
 
+<h2>2.2 Basic survey requirements:
+
+
+|Sl no.|Observation from survey|Requirements|
+|-----|------|-----|
+|1.|Machine installment|The machine should be easy to install|
+|2.|Cost|The machine should be built in minimum cost|
+|3.|Usage|It should be easy to use and operate to new user|
+|4.|No of balls to be thrown|The machine should throw 7-8 balls per minute|
+|5.|Weight of machine|It should be easy to carry and transportable|
+
 <h2>2.3 Identifying Client Objectives
 
 |Sl no.|Objectives|
@@ -26,6 +37,10 @@ Toy company is in need of an innovative toy for children to be made, which invol
 |1|Machine should preferably be semi-automatic.|
 |2|The machine should be compact in size.|
 |3|Machine should be portable.|
+
+PROBLEM DEFINITION 1.1-
+
+Design a semi-automatic launching toy,which is able to hit the target 
 
 <h2>2.4 Identifying Constraints.
 
