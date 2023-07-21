@@ -36,7 +36,7 @@ T = 0.243/0.98
 T = 2.21 kg-cm
 
 ### 7.1.4 Selection of Motor
-As per the Standard Motor Selection chart, based on our torque = 2.21. We select a DC motor of speed 150 rpm.
+As per the Standard Motor Selection chart, based on our torque = 2.21. We select a DC motor of speed 200 rpm.
 
 ### 7.2 Adapter Selection
 #### 7.2.1 Adapter selection for DC motor
