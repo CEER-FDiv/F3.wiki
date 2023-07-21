@@ -3,7 +3,7 @@
 Mass formula for the following items is M= π*h.(r^2-(r-t)^2).mD
 |Term Definition|
 |-|
-|h=Height of the cylinder|
+|h=Height |
 |r=Outer radius|
 |t=Thickness|
 |mD=Mass Density|
@@ -12,7 +12,6 @@ Mass formula for the following items is M= π*h.(r^2-(r-t)^2).mD
 |-|-|-|
 |1 | Vertical Pipe | 170.02gms |
 |2 | Horizontal Pipe | 136.018gms |
-|3 | Hopper | 212.16gms |
 
 Total Mass = 545.19gms
 
