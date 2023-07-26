@@ -48,7 +48,7 @@ As per the Standard Motor Selection chart, based on our torque = 2.21. We select
 
 ##### By Multiplying FOS
    Total Current
-                   =900 mA*1.1.5
+                   =900 mA*1.5
                    =1.35 A
   Therefore we require 12v,1a Adaptor
 
