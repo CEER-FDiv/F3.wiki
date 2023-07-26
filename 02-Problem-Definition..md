@@ -50,10 +50,7 @@ Design a semi-automatic launching toy,which is able to hit the target  and it sh
 |2|There are around 250 units to be made.|
 |3|It should be meant for children teenagers and athletes.|
 
- ### PROBLEM DEFINITION 1.2-
-
-
-Design a semi-automatic launching toy which is able to hit the target on our commands ,it should be portable and user friendly .Machine must not exceed the size of 2 feet in length,1feet in height and 1feet in width,should be able to launch and hit the target atleast 5 times and cost to build the toy should not exceed Rs 3000/-
+ 
 
 <h2>2.5 Establish Functions.
 
@@ -65,8 +62,7 @@ Design a semi-automatic launching toy which is able to hit the target on our com
 |4|It should be entertaining in a challenging way|
 
 
-### PROBLEM DEFINATION  1.3-
-Design a semi-automatic launching toand hit the target on our command ,it should be portable and user friendly.Toy most not exceed the size of 2ft in length ,1ft in height ,1ft in width, it should able to hit the target for atleast 6 times ,budget to build should not exceed Rs 4000/- and it should work for 3hours continuously on a single charge . Machine should indicate the user that the ball is been loaded,it is ready to launch and the launching is completed .
+
 
 
 
